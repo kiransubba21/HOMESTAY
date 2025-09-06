@@ -1,0 +1,1477 @@
+:root {
+    --red: #ff3838;
+
+}
+
+* {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: all .2s linear;
+}
+
+*::selection {
+    background: var(--red);
+    color: #fff;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+body {
+    background: #f7f7f7;
+    font-family:sans-serif;
+
+}
+
+section {
+    padding: 2rem 9%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 3.5rem;
+    padding: 1rem;
+    color: #666;
+}
+
+.heading span {
+    color: var(--red);
+}
+
+.load span{
+    color: var(--red)
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 2rem 9%;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.btn0 {
+    display: inline-block;
+    padding: .8rem 3rem;
+    border: .2rem solid var(--red);
+    color: var(--red);
+    cursor: pointer;
+    font-size: 1.7rem;
+    border-radius: .5rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    margin-top: 1rem;
+}
+
+.btn0::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0%;
+    height: 100%;
+    background: var(--red);
+    transition: .3s linear;
+    z-index: -1;
+}
+
+.btn0:hover::before {
+    width: 100%;
+    left: 0;
+
+}
+
+.btn0:hover {
+    color: #fff;
+}
+
+
+
+header .logo {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: #666;
+}
+
+header .logo i {
+    padding-right: .5rem;
+    color: var(--red);
+}
+
+header .navbar a {
+    font-size: 2rem;
+    margin-left: 2rem;
+    color: #666;
+}
+
+header .navbar a:hover {
+    color: var(--red);
+}
+
+#menu-bar {
+    font-size: 3rem;
+    cursor: pointer;
+    color: #666;
+    border: .1rem solid #666;
+    border-radius: .3rem;
+    padding: .5rem 1.5rem;
+    display: none;
+}
+
+.home {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    min-height: 100vh;
+    align-items: center;
+    background: url(images/home-bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content {
+    flex: 1 1 40rem;
+    padding-bottom: 15rem;
+}
+
+.home .image {
+    flex: 1 1 40rem;
+    border-radius: 1rem;
+    padding-left: 80px;
+}
+
+.home .image img {
+    width: 80%;
+    height: 80%;
+    
+   
+    border-radius: 1rem;
+}
+
+.home .content h3 {
+    font-size: 5rem;
+    color: #333;
+}
+
+.home .content p {
+    font-size: 1.7rem;
+    color: #666;
+    padding: 1rem 0;
+}
+/*Image slider or Gallery CSS*/
+
+ /* Define a CSS variable for the red color if 'var(--red)' is used elsewhere */
+        :root {
+            --red: #FF0000; /* Example red color, adjust as needed */
+        }
+
+        /* Essential styles for the slider container */
+        .slider-container {
+            position: relative;
+            max-width: 100%; /* You might want to make this responsive, e.g., max-width: 800px; */
+            height: 400px; /* Fixed height for simplicity, adjust as needed */
+            margin: auto;
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Styles for the slides wrapper */
+        .slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 100%;
+        }
+
+        /* Styles for individual slides */
+        .slide {
+            min-width: 100%;
+            height: 100%;
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Styles for images within slides */
+    .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    display: block;
+    background: #f3f3f3;
+}
+
+        /* Only show the active slide */
+        .slide.active {
+            opacity: 1;
+            pointer-events: auto;
+            z-index: 1;
+        }
+
+        /* Styles for navigation buttons (arrows) */
+        .nav-button {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            padding: 0.25rem; /* Thin buttons */
+            color: black; /* Black arrows */
+            font-weight: bold;
+            font-size: 2.5rem; /* Larger arrows */
+            transition: color 0.3s ease;
+            user-select: none;
+            z-index: 10;
+        }
+
+        .nav-button:hover {
+            color: #717171; /* Darker grey on hover */
+        }
+
+        /* Positioning for previous and next buttons */
+        .prev {
+            left: 1rem;
+        }
+
+        .next {
+            right: 1rem;
+        }
+
+        /* Styles for dot indicators */
+        .dots-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 1.5rem;
+            gap: 0.75rem;
+        }
+
+        .dot {
+            cursor: pointer;
+            height: 0.75rem;
+            width: 0.75rem;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        .dot.active,
+        .dot:hover {
+            background-color: #717171;
+        }
+
+        /* General gallery styles */
+        #gallery h2 {
+            text-align: center;
+            font-size: 3.5rem;
+            padding: 1rem;
+            color: #666;
+        }
+
+        #gallery h2 span {
+            color: var(--red); /* Uses the CSS variable defined above */
+        }
+
+/*oOur services styles*/
+
+
+.speciality .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.speciality .box-container .box {
+    flex: 1 1 40rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    border: .1rem solid rgba(0, 0, 0, .3);
+    cursor: pointer;
+    border-radius: .5rem;
+}
+
+.speciality .box-container .box .image {
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+    position: absolute;
+    top: -100%;
+    left: 0;
+}
+
+.speciality .box-container .box .content {
+    text-align: center;
+    background: #fff;
+    padding: 2rem;
+}
+
+.speciality .box-container .box .content img {
+    margin: 1.5rem 0;
+}
+
+.speciality .box-container .box .content h3 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.speciality .box-container .box .content p {
+    font-size: 1.6rem;
+    color: #666;
+    padding: 1rem 0;
+}
+
+.speciality .box-container .box:hover .image {
+    top: 0;
+}
+
+.speciality .box-container .box:hover .content {
+    transform: translateY(100%);
+}
+/*ABOUT STYLES*/
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    min-height: 100vh;
+    align-items: center;
+    background: url(images/home-bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.about .content {
+    flex: 1 1 40rem;
+    padding-bottom: 15rem;
+}
+
+.about .image {
+    flex: 1 1 40rem;
+    border-radius: 1rem;
+    padding-left: 80px;
+}
+
+.about .image img {
+    width: 100%;
+    height: 100%;
+    max-width: 500px;   /* Optional: limit max size for large screens */
+    max-height: 500px;  /* Optional: limit max size for large screens */
+    border-radius: 1rem;
+    display: block;
+}
+.about .content h3 {
+    font-size: 6rem;
+    color: #333;
+}
+
+.about .content p {
+    font-size: 2.3rem;
+    color: #666;
+    padding: 1rem 0;
+    line-height: 1.7;
+}
+
+#about h3 span {
+    color: var(--red);
+}
+/*review styles*/
+
+
+        /* Container for the review page content */
+        .review-page-container {
+            max-width: 960px; /* Equivalent to max-w-4xl */
+            margin-left: auto;
+            margin-right: auto;
+            padding: 1rem; /* p-4 */
+        }
+        @media (min-width: 640px) { /* sm:p-6 */
+            .review-page-container {
+                padding: 1.5rem;
+            }
+        }
+        @media (min-width: 1024px) { /* lg:p-8 */
+            .review-page-container {
+                padding: 2rem;
+            }
+        }
+
+        /* Header Section for Reviews (now a section with similar styling) */
+        .review-summary-section { /* Renamed class from .review-header-section */
+            background-color: #ffffff; /* bg-white */
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+            padding: 1.5rem; /* p-6 */
+            margin-bottom: 2rem; /* mb-8 */
+            display: flex;
+            flex-direction: column; /* flex-col */
+            align-items: center; /* items-center */
+            font-family: 'Nunito', sans-serif;
+
+            justify-content: space-between; /* justify-between */
+        }
+        @media (min-width: 640px) { /* sm:flex-row */
+            .review-summary-section {
+                flex-direction: row;
+            }
+        }
+
+        .review-header-text-content {
+            font-family: 'Nunito', sans-serif;
+
+            text-align: center; /* text-center */
+            margin-bottom: 1rem; /* mb-4 */
+        }
+        @media (min-width: 640px) { /* sm:text-left sm:mb-0 */
+            .review-header-text-content {
+                text-align: left;
+                margin-bottom: 0;
+            }
+        }
+
+        .review-header-title {
+            font-size: 4rem; /* text-4xl */
+            font-weight:400; /* font-extrabold */
+            color: #666; /* text-blue-800 */
+            margin-bottom: 0.5rem; /* mb-2 */
+        }
+
+        .review-header-subtitle {
+            font-size: 2rem; /* text-lg */
+            color: #4b5563; /* text-gray-600 */
+        }
+
+        .average-rating-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem; /* space-x-4 */
+        }
+
+        .average-rating-display {
+            font-size: 4rem; /* text-5xl */
+            font-weight: 700; /* font-bold */
+            color: var(--red); /* text-yellow-500 */
+        }
+
+        .average-stars-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .average-stars-flex {
+            display: flex;
+        }
+
+        .total-reviews-count {
+            font-size: 2rem; /* text-sm */
+            color: #6b7280; /* text-gray-500 */
+        }
+
+        /* Review Submission Form Section */
+        .review-submission-section {
+            background-color: #ffffff; /* bg-white */
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+            padding: 1.5rem; /* p-6 */
+            margin-bottom: 2rem; /* mb-8 */
+        }
+
+        .review-section-title {
+            font-size: 2rem; /* text-2xl */
+            font-weight: 700; /* font-bold */
+            color: #666; /* text-blue-700 */
+            margin-bottom: 1.5rem; /* mb-6 */
+            border-bottom: 1px solid #e5e7eb; /* border-b pb-4 */
+            padding-bottom: 1rem;
+        }
+
+        .review-form-styles {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem; /* space-y-6 */
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 1.45rem; /* text-lg */
+            font-weight: 500; /* font-medium */
+            color: #374151; /* text-gray-700 */
+            margin-bottom: 0.5rem; /* mb-2 */
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem 1rem; /* px-4 py-3 */
+            border: 1px solid #d1d5db; /* border border-gray-300 */
+            border-radius: 0.5rem; /* rounded-lg */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+            font-size: 1.20rem;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--red); /* focus:border-blue-500 */
+            box-shadow: rgb(36, 32, 32); /* focus:ring-blue-500 focus:ring-offset-2 */
+        }
+
+        .form-textarea {
+            resize: vertical; /* resize-y */
+        }
+
+        .submit-button {
+              display: inline-block;
+              padding: .8rem 3rem;
+              border: .2rem solid var(--red);
+              color: var(--red);
+              cursor: pointer;
+              font-size: 1.7rem;
+              border-radius: .5rem;
+              position: relative;
+               overflow: hidden;
+            z-index: 0;
+            margin-top: 1rem;
+        }
+
+.submit-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0%;
+    height: 100%;
+    background: var(--red);
+    transition: .3s linear;
+    z-index: -1;
+}
+
+.submit-button:hover::before {
+    width: 100%;
+    left: 0;
+
+}
+
+.submit-button:hover {
+    color: #fff;
+}
+
+
+
+        @media (min-width: 640px) { /* sm:w-auto */
+            .submit-button {
+                width: auto;
+            }
+        }
+
+        /* Display Reviews Section */
+        .reviews-display-section {
+            background-color: #ffffff; /* bg-white */
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+            padding: 1.5rem; /* p-6 */
+            font-size: 1.50rem;
+        }
+
+        .reviews-list-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem; /* space-y-6 */
+            max-height: 600px; /* max-h-[600px] */
+            overflow-y: auto; /* overflow-y-auto */
+            padding-right: 0.5rem; /* pr-2 */
+        }
+
+        .no-reviews-message {
+            color: #6b7280; /* text-gray-500 */
+            text-align: center; /* text-center */
+            padding-top: 2rem; /* py-8 */
+            padding-bottom: 2rem;
+        }
+
+        /* Individual Review Card */
+        .review-card {
+            background-color: #f9fafb; /* bg-gray-50 */
+            border-radius: 0.5rem; /* rounded-lg */
+            padding: 1.25rem; /* p-5 */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+            border: 1px solid #e5e7eb; /* border border-gray-200 */
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.75rem; /* mb-3 */
+        }
+
+        .profile-circle {
+            width: 3rem; /* w-10 */
+            height: 3rem; /* h-10 */
+            border-radius: 9999px; /* rounded-full */
+            background-color: #bfdbfe; /* bg-blue-200 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e40af; /* text-blue-800 */
+            font-weight: 700; /* font-bold */
+            margin-right: 0.75rem; /* mr-3 */
+            flex-shrink: 0; /* flex-shrink-0 */
+        }
+
+        .reviewer-info {
+            flex-grow: 1; /* flex-grow */
+        }
+
+        .reviewer-name-display {
+            font-size: 1.45rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.2rem;
+        }
+
+        .review-stars-flex {
+            display: flex;
+            margin-bottom: 0.25rem;
+        }
+
+        .review-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .review-text {
+            color: #374151;
+            margin-bottom: 1rem;
+            line-height: 1.625;
+        }
+
+        .review-date {
+            font-size: 1rem;
+            color: #6b7280;
+            text-align: right;
+        }
+
+        /* Custom styles for star rating */
+        .star-rating input[type="radio"] {
+            display: none;
+        }
+
+        .star-rating label {
+            font-size: 4rem;
+            color: #ccc;
+            cursor: pointer;
+            transition: color 0.2s ease-in-out;
+        }
+
+        .star-rating label:hover,
+        .star-rating label:hover ~ label,
+        .star-rating input[type="radio"]:checked ~ label {
+            color: var(--red);
+        }
+
+        .star-rating {
+            direction: rtl; /* For right-to-left star selection */
+            display: inline-block;
+        }
+        .star-rating label {
+            display: inline-block;
+        }
+
+        /* Star icon styles for JS rendering */
+        .star-icon {
+            font-size: 2rem; /* Default for review cards */
+            color: #ccc; /* Default empty star color */
+        }
+        .star-icon.star-filled {
+            color: #FFD700; /* Gold color for filled stars */
+        }
+        .star-icon.star-empty {
+            color: #ccc; /* Grey for empty stars */
+        }
+
+        /* Specific sizes for stars rendered by JS */
+        .star-medium {
+            font-size: 1.25rem;
+        }
+        .star-large {
+            font-size: 2rem;
+        }
+        .star-display-large {
+            font-size: 3rem;
+        }
+
+        /* Basic scrollbar styling for review list */
+        .reviews-list-container::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .reviews-list-container::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .reviews-list-container::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+
+        .reviews-list-container::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        /* --- Media Queries for Responsiveness (specific to this section) --- */
+        @media (max-width: 768px) {
+            .review-summary-section { /* Updated class name */
+                flex-direction: column;
+            }
+            .review-header-text-content {
+                text-align: center;
+            }
+            .submit-button {
+                width: 100%;
+            }
+        }
+
+#head1 h1 span {
+    color: var(--red);
+}
+
+/*footer*/
+
+.footer {
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 70px 0 30px 0; /* Increased top and bottom padding */
+    font-family: Arial, sans-serif;
+    width: 100%;
+    position: relative;
+    bottom: 0;
+    left: 0;
+}
+
+.footer .credit {
+    padding: 3.5rem 1rem 2rem 1rem; /* Increased padding for more space */
+    color: #000000;
+    font-weight: normal;
+    font-size: 2.2rem;
+    text-align: center;
+    background: #f8f9fa;
+    margin-bottom: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 30px; /* More space below columns */
+    flex-wrap: wrap;
+}
+
+.footer-content {
+    flex: 1;
+    padding: 0 30px;
+    text-decoration: none;
+    min-width: 220px;
+    margin-bottom: 30px; /* More space between rows on small screens */
+}
+
+.footer-content h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.footer-content ul li {
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.footer-content ul li a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.footer-content ul li a:hover {
+    color: #ff3838;
+}
+
+.social-icons {
+    display: flex;
+    padding: 0;
+    justify-content: flex-start;
+    gap: 16px;
+}
+.social-icons li {
+    list-style: none;
+}
+
+.social-icons a {
+    /* Remove the default color and set to inherit for fallback */
+    color: inherit;
+    font-size: 28px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Instagram */
+.social-icons a[href*="instagram"], .social-icons a[href=""] i.fab.fa-instagram {
+    color: #E4405F;
+}
+/* Facebook */
+.social-icons a[href*="facebook"] {
+    color: #1877F3;
+}
+/* YouTube */
+.social-icons a[href*="youtube"] {
+    color: #FF0000;
+}
+/* WhatsApp */
+.social-icons a[href*="whatsapp"] {
+    color: #25D366;
+}
+
+/* On hover, darken a bit */
+.social-icons a:hover {
+    filter: brightness(0.85);
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-content {
+        width: 100%;
+        max-width: 500px;
+        text-align: center;
+        padding: 0 15px;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+    .footer .credit {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 40px 0 10px 0;
+    }
+    .footer-content h3 {
+        font-size: 19px;
+    }
+    .footer-content ul li {
+        font-size: 15px;
+    }
+    .social-icons a {
+        font-size: 22px;
+    }
+    .footer .credit {
+        font-size: 1.1rem;
+        padding: 2rem 0.5rem 1rem 0.5rem;
+    }
+}
+/*...existing code...*/
+
+.loader-container.fade-out {
+    top: -100%;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0rem);
+    }
+
+    50% {
+        transform: translateY(3rem);
+    }
+}
+/* --- Media Queries for Responsiveness --- */
+        @media (max-width: 768px) {
+            .footer .container {
+                flex-direction: column; /* Stack columns vertically */
+                align-items: center; /* Center items when stacked */
+            }
+
+            .footer-content {
+                width: 100%; /* Full width when stacked */
+                max-width: 400px; /* Limit width for better readability on small screens */
+                text-align: center; /* Center text within each column */
+                padding: 0 10px; /* Adjust padding */
+            }
+
+            .social-icons {
+                justify-content: center; /* Center social icons on small screens */
+            }
+
+            .footer .credit {
+                font-size: 1rem; /* Smaller font size for credit text */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .page-header h1 {
+                font-size: 1.75rem;
+            }
+            .page-header p {
+                font-size: 1rem;
+            }
+            .footer {
+                padding: 30px 0; /* Reduce footer padding on very small screens */
+            }
+            .footer-content h3 {
+                font-size: 18px;
+            }
+            .footer-content ul li {
+                font-size: 14px;
+            }
+            .social-icons a {
+                font-size: 20px;
+            }
+        }
+/*book now styles*/
+
+     /* General Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f3f4f6; /* Light gray background */
+            color: #374151; /* Dark gray text */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            /* Added min-height and flex properties to center content for this standalone example */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* --- Header Styles --- */
+        header {
+            background: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%; /* Ensure header spans full width */
+            box-sizing: border-box; /* Include padding in width */
+        }
+
+
+        .navbar a {
+            font-size: 1rem;
+            color: #555;
+            margin-left: 1.5rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: #3b82f6;
+        }
+
+        /* --- Main Page Content (simplified as main-page-wrapper is removed) --- */
+        .main-content-placeholder { /* New class for the content that was inside main-page-wrapper */
+            text-align: center;
+            padding: 2rem;
+            flex-grow: 1; /* Allows this content to take available space */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-content-placeholder h1 {
+            font-size: 3rem;
+            color: #1e40af;
+            margin-bottom: 1rem;
+        }
+
+        .main-content-placeholder p {
+            font-size: 1.2rem;
+            color: #4b5563;
+            margin-bottom: 2rem;
+        }
+
+        /* This button is now just a regular button, not part of a specific wrapper */
+        .book-now-button {
+            padding: 1rem 2rem;
+            background-color: #2563eb;
+            color: #ffffff;
+            font-weight: 600;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: background-color 0.3s ease-in-out;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        .book-now-button:hover {
+            background-color: #1e40af;
+        }
+
+        /* --- Modal (Pop-up) Styles --- */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed; /* Stay in place */
+            z-index: 1000; /* Sit on top of everything */
+            left: 0;
+            top: 0;
+            width: 100%; /* Full width */
+            height: 100%; /* Full height */
+            overflow: auto; /* Enable scroll if content is too tall */
+            background-color: rgba(0,0,0,0.7); /* Black w/ opacity */
+            display: none; /* Use flexbox for centering content */
+            align-items: center; /* Center vertically */
+            justify-content: center; /* Center horizontally */
+            -webkit-animation: fadeIn 0.5s; /* Fade in animation */
+            animation: fadeIn 0.5s; /* Fade in animation */
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 90%; /* Responsive width */
+            max-width: 600px; /* Max width for larger screens */
+            border-radius: 0.75rem; /* Rounded corners */
+            position: relative; /* For positioning the close button */
+            box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+            -webkit-animation: slideInTop 0.4s; /* Slide in animation */
+            animation: slideInTop 0.4s; /* Slide in animation */
+            max-height: 90vh; /* Max height to allow scrolling if content is long */
+            overflow-y: auto; /* Enable vertical scrolling for modal content */
+        }
+
+        /* Close Button for Modal */
+        .close-button {
+            color: #aaa;
+            position: absolute; /* Position relative to modal-content */
+            top: 10px;
+            right: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close-button:hover,
+        .close-button:focus {
+            color: #000;
+        }
+
+        /* --- Animations --- */
+        @-webkit-keyframes fadeIn {
+            from {opacity: 0}
+            to {opacity: 1}
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0}
+            to {opacity: 1}
+        }
+
+        @-webkit-keyframes slideInTop {
+            from {-webkit-transform: translateY(-200px); opacity: 0;}
+            to {-webkit-transform: translateY(0); opacity: 1;}
+        }
+
+        @keyframes slideInTop {
+            from {transform: translateY(-200px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        /* --- Homestay Booking Form Styles --- */
+        .page-header {
+            text-align: left;
+            margin-bottom: 1.5rem; /* Adjusted for modal context */
+            padding-top: 1rem; /* Space from close button */
+        }
+
+        .page-header h1 {
+            font-size: 3rem; /* Adjusted for modal context */
+            font-weight: 100;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        #page-header h1 span{
+            color: var(--red);
+        }
+
+        .page-header p {
+            font-size: 1.5rem; /* Adjusted for modal context */
+            color: #666;
+        }
+
+       
+
+        .confirmation-message {
+            background-color: #d1fae5;
+            color: #065f46;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-top: 1.5rem; /* Adjusted for modal context */
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+
+        /* --- Responsive Adjustments for Main Page and Modal --- */
+        @media (max-width: 768px) {
+            .main-content-placeholder h1 {
+                font-size: 2.2rem;
+            }
+            .main-content-placeholder p {
+                font-size: 1rem;
+            }
+            .book-now-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+            .modal-content {
+                width: 95%; /* Wider on smaller screens */
+                padding: 15px;
+            }
+            .page-header h1 {
+                font-size: 1.7rem;
+            }
+            .page-header p {
+                font-size: 0.9rem;
+            }
+            .form-group label {
+                font-size: 0.9rem;
+            }
+            .form-input {
+                padding: 0.5rem 0.7rem;
+            }
+            .submit-button {
+                padding: 0.6rem 1rem;
+                font-size: 0.95rem;
+            }
+
+            /* Header specific adjustments for smaller screens */
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0.8rem 3%;
+            }
+            .navbar {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                margin-top: 1rem;
+            }
+            .navbar a {
+                margin: 0.5rem 0;
+                width: 100%;
+                text-align: left;
+            }
+            .navbar .btn0 {
+                width: auto; /* Keep button size natural */
+                margin-top: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-content-placeholder h1 {
+                font-size: 1.8rem;
+            }
+            .main-content-placeholder p {
+                font-size: 0.9rem;
+            }
+            .book-now-button {
+                padding: 0.7rem 1.2rem;
+                font-size: 0.9rem;
+            }
+            .modal-content {
+                padding: 10px;
+            }
+            .close-button {
+                font-size: 24px;
+                top: 5px;
+                right: 10px;
+            }
+            .page-header h1 {
+                font-size: 1.5rem;
+                margin-top: 0.5rem;
+            }
+            .page-header p {
+                font-size: 0.8rem;
+            }
+            .form-input {
+                padding: 0.4rem 0.6rem;
+            }
+            .submit-button {
+                padding: 0.5rem 0.8rem;
+                font-size: 0.9rem;
+            }
+        }
+#home h3 span{
+    color: var(--red);
+}
+/* Success Tick Popup Styles */
+#success-tick-popup {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dark overlay */
+    z-index: 1000;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    flex-direction: column; /* Stack tick and text vertically */
+}
+
+.tick-content {
+    background-color: #fff;
+    padding: 40px 60px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transform: scale(0.9); /* Slightly smaller initially */
+    animation: popIn 0.3s ease-out forwards;
+}
+
+.tick-icon {
+    font-size: 80px;
+    color: #4CAF50; /* Green color for the tick */
+    margin-bottom: 20px;
+    animation: bounceIn 0.6s ease-out;
+}
+
+.tick-text {
+    font-size: 24px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Animations */
+@keyframes popIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.1);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Responsive styles for review stars and form */
+@media (max-width: 600px) {
+    .star-rating label {
+        font-size: 2.5rem;
+    }
+    .star-icon {
+        font-size: 1.2rem;
+    }
+    .review-section-title {
+        font-size: 1.3rem;
+    }
+    .review-header-title {
+        font-size: 2rem;
+    }
+    .review-header-subtitle {
+        font-size: 1rem;
+    }
+    .review-form-styles,
+    .reviews-list-container {
+        padding: 0.5rem;
+    }
+    .review-card {
+        padding: 0.7rem;
+    }
+    .reviewer-name-display {
+        font-size: 1rem;
+    }
+    .review-title {
+        font-size: 1rem;
+    }
+    .review-text {
+        font-size: 1rem;
+    }
+    .review-date {
+        font-size: 0.8rem;
+    }
+    .profile-circle {
+        width: 2rem;
+        height: 2rem;
+        font-size: 1rem;
+    }
+    .average-rating-display {
+        font-size: 2rem;
+    }
+    .total-reviews-count {
+        font-size: 1rem;
+    }
+    .review-summary-section,
+    .review-submission-section,
+    .reviews-display-section {
+        padding: 0.7rem;
+    }
+}
+    .reviews-display-section {
+        padding: 0.7rem;
+    }
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2.8rem;
+    color: #666;
+    cursor: pointer;
+    margin-left: 1rem;
+    z-index: 1001;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        z-index: 9999;
+        display: none;
+    }
+    .navbar a {
+        margin: 1rem 0 1rem 2rem;
+        width: auto;
+        font-size: 2rem;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    header {
+        position: relative;
+    }
+}
+
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    min-height: 100vh;
+    align-items: center;
+    background: url(images/home-bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.about .content {
+    flex: 1 1 40rem;
+    padding-bottom: 15rem;
+}
+.about .image {
+    flex: 1 1 40rem;
+    border-radius: 1rem;
+    padding-left: 80px;
+}
+.about .image img {
+    width: 100%;
+    height: 100%;
+    max-width: 500px;
+    max-height: 500px;
+    border-radius: 1rem;
+    display: block;
+}
+.about .content h3 {
+    font-size: 6rem;
+    color: #333;
+}
+.about .content p {
+    font-size: 2.3rem;
+    color: #666;
+    padding: 1rem 0;
+    line-height: 1.7;
+}
+#about h3 span {
+    color: var(--red);
+}
+
+@media (max-width: 900px) {
+    .about {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem 2rem;
+        min-height: auto;
+    }
+    .about .image {
+        padding-left: 0;
+        margin-bottom: 2rem;
+        width: 100%;
+    }
+    .about .image img {
+        max-width: 100%;
+        max-height: 300px;
+    }
+    .about .content {
+        padding-bottom: 2rem;
+        width: 100%;
+    }
+    .about .content h3 {
+        font-size: 3.2rem;
+    }
+    .about .content p {
+        font-size: 1.7rem;
+    }
+}
+
+

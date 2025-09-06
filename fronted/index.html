@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokhera Bari Retreat</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     <header>
+        <a href="#" class="logo"><i class="fas fa-home"></i>Pokhera Bari Retreat</a>
+        <nav class="navbar" id="navbar" style="flex: 1; position: relative; display: flex; flex-direction: row;">
+            <a href="#home">home</a>
+            <a href="#speciality">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#room">room</a>
+            <a href="#about">About</a>
+            <a href="#reviews-section">Reviews</a>
+            <a href="#contact">Contact Us</a>
+            <!-- Book Now button only in navbar, removed from dropdown -->
+            <a href="#" id="open-homestay-modal-nav" style="margin-left:auto;"><button class="btn0">Book Now</button></a>
+            <button id="close-navbar" style="position: absolute; top: 10px; right: 10px; background: none; border: none; font-size: 2.5rem; color: #666; cursor: pointer; display: none;">&times;</button>
+        </nav>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Pokhera <span>Bari Retreat</span></h3>
+            <p>Welcome to Pokhera Bari Retreat Homestay, Pokhara Bari Retreat is your eco-stay homestay,
+                offering a sustainable immersion into local culture. We minimize environmental
+                impact through responsible energy/water use, waste reduction, and supporting the
+                community, ensuring an authentic, green experience.</p>
+            <!-- <a href="#" class="btn0" id="open-homestay-modal-home">Book Now</a> -->
+            <a href="#about" class="btn0">Read More</a>
+        </div>
+
+        <div class="image">
+            <img src="images/4.jpeg" alt="">
+        </div>
+    </section>
+
+    <section id="homestay-booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" id="close-booking-modal" style="position: absolute; top: 10px; right: 20px; font-size: 2.5rem; color: #666; cursor: pointer;">&times;</span>
+
+            <header class="page-header">
+                <h1>Book Your Homestay</h1>
+                <p>Please fill in your details to reserve your stay.</p>
+            </header>
+
+            <form id="homestay-booking-form" class="booking-form">
+                <div class="form-group">
+                    <label for="checkin-date">Check-in Date:</label>
+                    <input type="date" id="checkin-date" name="checkinDate" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkout-date">Check-out Date:</label>
+                    <input type="date" id="checkout-date" name="checkoutDate" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="num-guests">Number of Guests:</label>
+                    <input type="number" id="num-guests" name="numGuests" min="1" value="1" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="full-name">Your Full Name:</label>
+                    <input type="text" id="full-name" name="fullName" placeholder="e.g., Jane Doe" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="e.g., jane.doe@example.com" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Your Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g., +1234567890" class="form-input" required>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Confirm Booking
+                </button>
+            </form>
+
+            <div id="confirmation-message" class="confirmation-message">
+                Your homestay booking has been successfully submitted! We will contact you shortly to confirm your reservation.
+            </div>
+        </div>
+    </section>
+    
+
+    
+      <section class="speciality" id="speciality">
+
+        <h1 class="heading"> Our <span>Services</span> </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img class="image" src="images/s1.jpg" alt="">
+                <div class="content">
+                    <h3>Clean and Comfortable Room</h3>
+                    <p><span>Our rooms at Pokhara Bari Retreat are meticulously cleaned 
+                        and designed for your utmost comfort. Enjoy plush bedding, ample 
+                        natural light, and a serene ambiance, ensuring a peaceful and restful 
+                        stay. Every detail is considered for your relaxation and well-being, 
+                        providing a truly inviting sanctuary.</span> </p>
+
+                </div>
+            </div>
+            <div class="box">
+                <img class="image" src="images/S2.jpg" alt="">
+                <div class="content">
+                    <h3>Home-Cooked Meals</h3>
+                    <p><span>Our home-cooked meals at Pokhara Bari Retreat offer a true
+                        taste of local culture. Prepared with fresh, locally sourced 
+                        ingredients, each dish is a delicious and authentic culinary
+                        experience. Enjoy wholesome, traditional flavors made with care, 
+                        reflecting our commitment to sustainability and a genuine homestay 
+                        experience.</span></p>
+
+                </div>
+            </div>
+            <div class="box">
+                <img class="image" src="images/S3.png" alt="">
+                <div class="content">
+                    <h3>Personalized & Experiential Services</h3>
+                    <p><span>Our personalized services at Pokhara Bari Retreat go beyond
+                         expectations, crafting unique experiences tailored to you.
+                          From guided nature walks and local cooking classes to cultural 
+                          immersions, we ensure every moment is authentic and memorable.
+                          Discover the true essence of Pokhara with bespoke adventures designed
+                           for your enjoyment and connection with our eco-friendly ethos.</span></p>
+
+                </div>
+            </div>
+            <div class="box">
+                <img class="image" src="images/S5.jpg" alt="">
+                <div class="content">
+                    <h3>Guided Nature & Village Walks</h3>
+                    <p><span>Explore the pristine beauty surrounding Pokhara 
+                        Bari Retreat with our knowledgeable local guides. Discover 
+                        hidden trails, observe diverse flora and fauna, and immerse 
+                        yourself in the authentic daily life of nearby villages. 
+                        These walks offer a deeper connection to nature and local 
+                        culture, promoting responsible tourism.</span></p>
+
+                </div>
+            </div>
+            <div class="box">
+                <img class="image" src="images/S5.jpg" alt="">
+                <div class="content">
+                    <h3>Local Cultural Performances & Storytelling</h3>
+                    <p><span>Immerse yourself in the rich heritage of the 
+                        region with captivating local cultural performances 
+                        and storytelling sessions. Experience traditional 
+                        music, dance, and ancient tales shared by community 
+                        members. These intimate gatherings offer a unique insight 
+                        into Nepalese traditions, fostering cultural exchange and appreciation.</span></p>
+
+                </div>
+            </div>
+            <div class="box">
+                <img class="image" src="images/S6.jpg" alt="">
+                <div class="content">
+                    <h3>Organic Garden & Farming Experience</h3>
+                    <p><span>onnect directly with our sustainable practices by
+                         participating in our organic garden and farming experience. 
+                         Learn about traditional farming methods, seasonal crops, and 
+                         the journey from farm to table. Harvest fresh ingredients for 
+                         your meals, gaining a hands-on appreciation for eco-friendly 
+                         living and local agriculture.</span></p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="Gallery py-1" id="gallery">
+        <h2>
+            Pokhara Bari <span>Retreat Gallery</span>
+        </h2>
+        <div class="slider-container w-full">
+            <div class="slides" id="slides-container">
+                <div class="slide">
+                    <img src="images/h1.jpg" alt="image 1" class="rounded-lg">
+                </div>
+                <div class="slide">
+                    <img src="images/h2.jpg" alt="image 2" class="rounded-lg">
+                </div>
+                <div class="slide">
+                    <img src="images/h3.jpg" alt="image 3" class="rounded-lg">
+                </div>
+                <div class="slide">
+                    <img src="images/4.jpeg" alt="image 4" class="rounded-lg">
+                </div>
+                <div class="slide">
+                    <img src="images/h5.jpg" alt="image 5" class="rounded-lg">
+                </div>
+                <div class="slide">
+                    <img src="images/h6.jpg" alt="image 6" class="rounded-lg">
+                </div>
+            </div>
+
+            <a class="nav-button prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="nav-button next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+
+        <div class="dots-container" id="dots-container">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="content">
+            <h3>About <span>Us</span></h3>
+            <p>Welcome to Pokhera Bari Retreat Homestay, Pokhara Bari Retreat is your eco-stay homestay,
+                offering a sustainable immersion into local culture. We minimize environmental
+                impact through responsible energy/water use, waste reduction, and supporting the.
+                <br>
+        </div>
+        <div class="image">
+            <img src="images/about.png" alt="">
+        </div>
+    </section>
+
+<!-- Room display block after About Us -->
+<div id="room" style="padding:3rem 0; background:#f9f9f9;">
+  <div style="max-width:1100px;margin:0 auto;">
+    <h2 style="text-align:center;font-size:2rem;font-weight:bold;margin-bottom:2rem;">Our Rooms</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:2rem;justify-content:center;">
+      <div style="background:#fff;border-radius:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.08);max-width:340px;padding:1.5rem;text-align:center;">
+        <img src="images/s1.jpg" alt="Deluxe Room" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;">
+        <h3 style="font-size:1.25rem;font-weight:600;">Deluxe Room</h3>
+        <div style="font-weight:bold;margin-bottom:0.5rem;">₹2,500/night</div>
+        <p style="margin-bottom:0.5rem; font-size:1.1rem; line-height:1.7;">
+          A spacious room with plush bedding, mountain view, attached bathroom, and free Wi-Fi.
+          Enjoy a private balcony, king-size bed, and a relaxing ambiance perfect for couples or solo travelers seeking comfort and tranquility. The room is designed for restful nights and peaceful mornings, with plenty of natural light and modern amenities.
+        </p>
+        <ul style="text-align:left;margin-bottom:1rem;">
+          <li>• King-size bed</li>
+          <li>• Private balcony</li>
+          <li>• Breakfast included</li>
+        </ul>
+        <button class="btn0 view-room-details" data-room="Deluxe Room" style="margin-bottom:0.5rem;">View Details</button>
+        <button class="btn0 book-room-btn" data-room="Deluxe Room">Book Now</button>
+      </div>
+      <div style="background:#fff;border-radius:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.08);max-width:340px;padding:1.5rem;text-align:center;">
+        <img src="images/S2.jpg" alt="Family Suite" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;">
+        <h3 style="font-size:1.25rem;font-weight:600;">Family Suite</h3>
+        <div style="font-weight:bold;margin-bottom:0.5rem;">₹4,000/night</div>
+        <p style="margin-bottom:0.5rem; font-size:1.1rem; line-height:1.7;">
+          Ideal for families, with two double beds, a sitting area, and a beautiful garden view.
+          The suite features a spacious living area, complimentary dinner, and plenty of space for relaxation and bonding. Perfect for groups or families who want comfort, privacy, and a touch of luxury during their stay.
+        </p>
+        <ul style="text-align:left;margin-bottom:1rem;">
+          <li>• 2 Double beds</li>
+          <li>• Spacious living area</li>
+          <li>• Complimentary dinner</li>
+        </ul>
+        <button class="btn0 view-room-details" data-room="Family Suite" style="margin-bottom:0.5rem;">View Details</button>
+        <button class="btn0 book-room-btn" data-room="Family Suite">Book Now</button>
+      </div>
+      <div style="background:#fff;border-radius:1rem;box-shadow:0 2px 8px rgba(0,0,0,0.08);max-width:340px;padding:1.5rem;text-align:center;">
+        <img src="images/S3.png" alt="Eco Cottage" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;">
+        <h3 style="font-size:1.25rem;font-weight:600;">Eco Cottage</h3>
+        <div style="font-weight:bold;margin-bottom:0.5rem;">₹1,800/night</div>
+        <p style="margin-bottom:0.5rem; font-size:1.1rem; line-height:1.7;">
+          A cozy cottage built with sustainable materials, perfect for couples or solo travelers.
+          Experience eco-friendly living with organic toiletries, a private garden, and a peaceful setting surrounded by nature. The cottage is designed for those who value sustainability and a unique, tranquil retreat.
+        </p>
+        <ul style="text-align:left;margin-bottom:1rem;">
+          <li>• Queen-size bed</li>
+          <li>• Organic toiletries</li>
+          <li>• Private garden</li>
+        </ul>
+        <button class="btn0 view-room-details" data-room="Eco Cottage" style="margin-bottom:0.5rem;">View Details</button>
+        <button class="btn0 book-room-btn" data-room="Eco Cottage">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Room Details Modal (hidden by default, shown when View Details is clicked) -->
+<div id="room-details-modal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.5);z-index:99999;align-items:center;justify-content:center;">
+  <div id="room-details-content" style="background:#fff;padding:2rem;border-radius:1rem;max-width:400px;width:90%;position:relative;">
+    <button id="close-room-details" style="position:absolute;top:10px;right:20px;font-size:2rem;background:none;border:none;cursor:pointer;">&times;</button>
+    <div id="room-details-inner"></div>
+    <div id="room-details-gallery" style="margin-top:1rem;display:flex;justify-content:center;gap:0.5rem;"></div>
+  </div>
+</div>
+
+    <section class="review-page-container" id="reviews-section">
+        <section class="review-summary-section" id="head1">
+            <div class="review-header-text-content">
+                <h1 class="review-header-title">Guest <span>Reviews</span></h1>
+                <p class="review-header-subtitle">Hear what our guests have to say about their stay!</p>
+            </div>
+            <div class="average-rating-container">
+                <span class="average-rating-display" id="average-rating-display">
+                    N/A
+                </span>
+                <div class="average-stars-info">
+                    <div id="average-stars" class="average-stars-flex">
+                        </div>
+                    <span class="total-reviews-count" id="total-reviews-count">(0 Reviews)</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="review-submission-section">
+            <h2 class="review-section-title">Leave a Review</h2>
+            <form id="review-form" class="review-form-styles">
+                <div class="form-group">
+                    <label for="rating">Your Rating:</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="5" required><label for="star5" title="5 stars">&#9733;</label>
+                        <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 stars">&#9733;</label>
+                        <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 stars">&#9733;</label>
+                        <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 stars">&#9733;</label>
+                        <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 star">&#9733;</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="reviewer-name">Your Name:</label>
+                    <input type="text" id="reviewer-name" name="reviewerName" placeholder="e.g., John Doe"
+                           class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="reviewer-email">Your Email:</label>
+                    <input type="email" id="reviewer-email" name="email" placeholder="e.g., yourname@example.com"
+                           class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-title">Review Title:</label>
+                    <input type="text" id="review-title" name="title" placeholder="Summarize your experience"
+                           class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Your Review:</label>
+                    <textarea id="review-text" name="text" rows="5" placeholder="Share your detailed experience here..."
+                              class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">
+                    Submit Review
+                </button>
+            </form>
+        </section>
+
+        <section class="reviews-display-section">
+            <h2 class="review-section-title">What Our Guests Say</h2>
+            <div id="reviews-list" class="reviews-list-container">
+
+            </div>
+        </section>
+    </section>
+
+    
+    <section class="footer" id="contact">
+
+        <div class="container">
+            <div class="footer-content">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Email: kiran.subba@msu.edu.in</li>
+                    <li>Phone: +91 9635937934</li>
+                    <li>Address: bermiok, 737111 , West Sikkim, Sikkim
+            </div>
+            <div class="footer-content">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#speciality">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews-section">Reviews</a></li>  
+                    <li><a href="#contact">Contact Us</a></li>
+                  
+                </ul>
+            </div>
+            <div class="footer-content">
+                <h3>Follow Us</h3>
+                <ul class="social-icons">
+                    <li><a href=""><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://www.facebook.com/share/16iTnyxAsq/"><i class="fab fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://wa.me/919635937934"><i class="fab fa-whatsapp"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    
+
+        <h1 class="credit">
+            created by <span><a href="#">POKHERA BARI RETRET</a></span> | all rights are reserved
+        </h1>
+    </section>
+
+     <a href="#home" class="fas fa-angle-up" id="scroll-top"></a>
+
+<!-- Loader GIF/Video Overlay -->
+<div class="loader-container" style="display:flex;position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:99999;align-items:center;justify-content:center;background:#fff;flex-direction:column;">
+    <img src="images/loader.gif" alt="Loading..." style="width:180px;height:180px;display:block;">
+    <p class="load" style="margin-top:1.5rem;font-size:1.5rem;text-align:center;">Welcome to <span>Pokhara Bari Retreat!</span></p>
+</div>
+
+<!-- Success Tick Popup -->
+    <div id="success-tick-popup">
+      <div class="tick-content">
+        <div class="tick-icon">&#10004;</div>
+        <div class="tick-text">Booking Confirmed!</div>
+      </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+    <script>
+      // Loader show/hide logic
+      window.addEventListener('DOMContentLoaded', function() {
+        var loader = document.querySelector('.loader-container');
+        if (loader) loader.style.display = 'flex';
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            if (loader) loader.classList.add('fade-out');
+            setTimeout(function() {
+              if (loader) loader.style.display = 'none';
+            }, 600);
+          }, 1200);
+        });
+
+        // Responsive navbar dropdown logic
+        var menuToggle = document.getElementById('menu-toggle');
+        var navbar = document.getElementById('navbar');
+        var closeNavbar = document.getElementById('close-navbar');
+        function handleResize() {
+          if (window.innerWidth <= 900) {
+            navbar.style.display = 'none';
+            menuToggle.style.display = 'block';
+          } else {
+            navbar.style.display = 'flex';
+            menuToggle.style.display = 'none';
+            if (closeNavbar) closeNavbar.style.display = 'none';
+          }
+        }
+        handleResize();
+        window.addEventListener('resize', handleResize);
+
+        menuToggle.addEventListener('click', function() {
+          if (navbar.style.display === 'none' || navbar.style.display === '') {
+            navbar.style.display = 'flex';
+            navbar.style.flexDirection = 'column';
+            navbar.style.position = 'absolute';
+            navbar.style.top = '100%';
+            navbar.style.left = '0';
+            navbar.style.width = '100%';
+            navbar.style.background = '#fff';
+            navbar.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+            navbar.style.zIndex = '9999';
+            if (closeNavbar) closeNavbar.style.display = 'block';
+          } else {
+            navbar.style.display = 'none';
+            if (closeNavbar) closeNavbar.style.display = 'none';
+          }
+        });
+
+        if (closeNavbar) {
+          closeNavbar.addEventListener('click', function() {
+            navbar.style.display = 'none';
+            closeNavbar.style.display = 'none';
+          });
+        }
+      });
+      var bookNowNav = document.getElementById('open-homestay-modal-nav');
+  var homestayModal = document.getElementById('homestay-booking-modal');
+  var closeBookingModal = document.getElementById('close-booking-modal');
+  function openModal() {
+    if (homestayModal) {
+      homestayModal.style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+  }
+  if (bookNowNav) {
+    bookNowNav.addEventListener('click', function(e) {
+      e.preventDefault();
+      openModal();
+    });
+  }
+  if (closeBookingModal) {
+    closeBookingModal.addEventListener('click', function() {
+      homestayModal.style.display = 'none';
+      document.body.style.overflow = '';
+    });
+  }
+      // Gallery auto-slide logic
+      (function() {
+        var slideIndex = 0;
+        var slides = document.querySelectorAll('#slides-container .slide');
+        var dots = document.querySelectorAll('#dots-container .dot');
+        function showSlide(n) {
+          if (!slides.length) return;
+          slides.forEach(function(slide, i) {
+            slide.style.display = (i === n) ? 'block' : 'none';
+          });
+          if (dots.length) {
+            dots.forEach(function(dot, i) {
+              dot.classList.toggle('active', i === n);
+            });
+          }
+        }
+        function nextSlide() {
+          slideIndex = (slideIndex + 1) % slides.length;
+          showSlide(slideIndex);
+        }
+        // Initialize slides
+        if (slides.length) {
+          slides.forEach(function(slide, i) {
+            slide.style.display = (i === 0) ? 'block' : 'none';
+          });
+          slideIndex = 0;
+          setInterval(nextSlide, 3000);
+        }
+      })();
+document.addEventListener('DOMContentLoaded', function() {
+  var roomButtons = document.querySelectorAll('.book-room-btn');
+  var bookingModal = document.getElementById('homestay-booking-modal');
+  roomButtons.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      if (bookingModal) {
+        bookingModal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+    });
+  });
+
+  // Room details modal logic
+  var detailsModal = document.getElementById('room-details-modal');
+  var detailsContent = document.getElementById('room-details-inner');
+  var galleryContainer = document.getElementById('room-details-gallery');
+  var closeDetails = document.getElementById('close-room-details');
+  var roomImages = {
+    "Deluxe Room": [
+      "images/s1.jpg",
+      "images/h1.jpg",
+      "images/h2.jpg"
+    ],
+    "Family Suite": [
+      "images/S2.jpg",
+      "images/h3.jpg",
+      "images/h5.jpg"
+    ],
+    "Eco Cottage": [
+      "images/S3.png",
+      "images/h6.jpg",
+      "images/4.jpeg"
+    ]
+  };
+  var detailsMap = {
+    "Deluxe Room": `
+      <h3 style="font-size:1.5rem;font-weight:600;margin-bottom:1rem;">Deluxe Room</h3>
+      <img id="main-room-image" src="images/S2.jpg" alt="Deluxe Room" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;cursor:pointer;">
+      <ul style="text-align:left;margin-bottom:1rem;">
+        <li>• King-size bed</li>
+        <li>• Private balcony</li>
+        <li>• Breakfast included</li>
+        <li>• Mountain view</li>
+        <li>• Attached bathroom</li>
+        <li>• Free Wi-Fi</li>
+      </ul>
+      <div style="font-weight:bold;">₹2,500/night</div>
+    `,
+    "Family Suite": `
+      <h3 style="font-size:1.5rem;font-weight:600;margin-bottom:1rem;">Family Suite</h3>
+      <img id="main-room-image" src="images/S2.jpg" alt="Family Suite" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;cursor:pointer;">
+      <ul style="text-align:left;margin-bottom:1rem;">
+        <li>• 2 Double beds</li>
+        <li>• Spacious living area</li>
+        <li>• Complimentary dinner</li>
+        <li>• Garden view</li>
+        <li>• Perfect for families</li>
+      </ul>
+      <div style="font-weight:bold;">₹4,000/night</div>
+    `,
+    "Eco Cottage": `
+      <h3 style="font-size:1.5rem;font-weight:600;margin-bottom:1rem;">Eco Cottage</h3>
+      <img id="main-room-image" src="images/S3.png" alt="Eco Cottage" style="width:100%;border-radius:0.75rem;margin-bottom:1rem;cursor:pointer;">
+      <ul style="text-align:left;margin-bottom:1rem;">
+        <li>• Queen-size bed</li>
+        <li>• Organic toiletries</li>
+        <li>• Private garden</li>
+        <li>• Sustainable materials</li>
+        <li>• Ideal for couples or solo travelers</li>
+      </ul>
+      <div style="font-weight:bold;">₹1,800/night</div>
+    `
+  };
+  document.querySelectorAll('.view-room-details').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      var roomName = link.getAttribute('data-room');
+      detailsContent.innerHTML = detailsMap[roomName] || "Room details not found.";
+      // Gallery thumbnails
+      galleryContainer.innerHTML = '';
+      var imgs = roomImages[roomName] || [];
+      imgs.forEach(function(src, idx) {
+        var thumb = document.createElement('img');
+        thumb.src = src;
+        thumb.style.width = '60px';
+        thumb.style.height = '60px';
+        thumb.style.objectFit = 'cover';
+        thumb.style.borderRadius = '0.5rem';
+        thumb.style.cursor = 'pointer';
+        thumb.style.border = idx === 0 ? '2px solid #333' : '2px solid #eee';
+        thumb.setAttribute('data-idx', idx);
+        galleryContainer.appendChild(thumb);
+      });
+      detailsModal.style.display = 'flex';
+
+      // Image switching logic
+      var currentIdx = 0;
+      var mainImg = detailsContent.querySelector('#main-room-image');
+      function setMainImage(idx) {
+        mainImg.src = imgs[idx];
+        Array.from(galleryContainer.children).forEach(function(img, i) {
+          img.style.border = i === idx ? '2px solid #333' : '2px solid #eee';
+        });
+        currentIdx = idx;
+      }
+      if (mainImg && imgs.length) {
+        mainImg.onclick = function() {
+          var nextIdx = (currentIdx + 1) % imgs.length;
+          setMainImage(nextIdx);
+        };
+        Array.from(galleryContainer.children).forEach(function(img, i) {
+          img.onclick = function() { setMainImage(i); };
+        });
+        setMainImage(0);
+      }
+    });
+  });
+  if (closeDetails) {
+    closeDetails.addEventListener('click', function() {
+      detailsModal.style.display = 'none';
+    });
+  }
+  if (detailsModal) {
+    detailsModal.addEventListener('click', function(e) {
+      if (e.target === detailsModal) detailsModal.style.display = 'none';
+    });
+  }
+});
+    </script>
+    <style>
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        width: 100%;
+    }
+    #open-homestay-modal-nav {
+        width: 100%;
+        display: block;
+        margin: 1rem 0 0 0;
+        text-align: left;
+    }
+    #open-homestay-modal-nav .btn0 {
+        width: 100%;
+        font-size: 1.2rem;
+        padding: 0.7rem 0;
+    }
+}
+@media (min-width: 901px) {
+    .navbar {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        position: relative;
+    }
+    .navbar a {
+        margin-right: 2rem;
+        margin-bottom: 0;
+        display: inline-block;
+    }
+    #open-homestay-modal-nav {
+        margin-left: auto;
+        display: inline-block;
+    }
+}
+</style>
+
+
+</script>
+</body>
+</html>
